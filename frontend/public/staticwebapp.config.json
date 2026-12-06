@@ -1,0 +1,4 @@
+{
+  "navigationFallback": { "rewrite": "/index.html", "exclude": ["/assets/*", "/config.json"] },
+  "globalHeaders": { "Cache-Control": "no-cache" }
+}
